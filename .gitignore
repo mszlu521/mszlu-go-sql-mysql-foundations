@@ -1,0 +1,5 @@
+*.exe
+sql-ticket
+sql-ticket-backup.sql
+.env
+*.log
